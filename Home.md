@@ -3,7 +3,9 @@ Welcome to the builder-python wiki!
 # Community
 
 ## How to Contribute
-Read the 
+Read the Open Source Guide by GitHub.
+
+Read about the [Anatomy of an Open Source Project](https://opensource.guide/how-to-contribute/#anatomy-of-an-open-source-project).
 
 ## How was the community designed?
 I followed the guide provided by GitHub. GitHub recommends community standards in their [Open Source Guide](https://opensource.guide/).
