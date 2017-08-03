@@ -1,4 +1,4 @@
-Welcome to the builder-python wiki!
+Welcome to the builder-python wiki.
 
 # Community
 
