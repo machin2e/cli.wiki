@@ -1,5 +1,6 @@
 [Home](Home)  
 [Platform](Platform)  
+[Projects](Projects)  
 [Concepts](Concepts)  
 [Contribute](Contribute)  
 [Helpful Resources](Helpful-Resources)  
