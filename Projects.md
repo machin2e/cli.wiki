@@ -1,0 +1,1 @@
+The platform is a general purpose system for building embedded systems. We simply call these _projects_.
