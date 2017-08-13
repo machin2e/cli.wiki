@@ -6,6 +6,6 @@ We chose tools to make contribution, extension, and revision accessible to the p
 
 The tools we used:
 
-- CircuitMaker
+- CircuitMaker [Website](https://circuitmaker.com/), [Forum](https://circuitmaker.com/forum), [YouTube Tutorials](https://www.youtube.com/channel/UCbkzlBx4QBw51f-lVDUKewg)
 - Gitter
 - GitHub (here!)
