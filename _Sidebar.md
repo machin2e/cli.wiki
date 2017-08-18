@@ -4,4 +4,4 @@
 [Philosophy](Philosophy)  
 [Concepts](Concepts)  
 [Contribute](Contribute)  
-[Helpful Resources](Helpful-Resources)  
+[Useful Resources](Helpful-Resources)  
