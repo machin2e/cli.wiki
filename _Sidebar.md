@@ -1,7 +1,7 @@
 [Home](Home)  
-[Philosophy](Philosophy)  
 [Platform](Platform)  
 [Projects](Projects)  
+[Philosophy](Philosophy)  
 [Concepts](Concepts)  
 [Contribute](Contribute)  
 [Helpful Resources](Helpful-Resources)  
