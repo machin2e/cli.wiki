@@ -10,6 +10,9 @@ Machineee uses tools that make working as a community as easy as possible. We us
 - Gitter
 - GitHub (here!)
 
+- [TinkerCad](https://www.tinkercad.com/) for simple component structure modeling that lends itself to sharing and re-use.
+- [FreeCAD](https://www.freecadweb.org/) if you need heaver-lifting CAD environment.
+
 Also:
 - make systems using Machineee tools!
 - build things on the Dashboard
