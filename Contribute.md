@@ -16,3 +16,14 @@ Machineee uses tools that make working as a community as easy as possible. We us
 Also:
 - make systems using Machineee tools!
 - build things on the Dashboard
+
+## Training
+
+### Circuit Design
+TODO
+
+### Software
+TODO
+
+## Component Modeling
+###
