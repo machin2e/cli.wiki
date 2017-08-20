@@ -8,3 +8,4 @@
 # Design Inspiration
 
 - [One Education Infinity XO modular laptop](https://www.one-education.org/pages/infinity)
+- [Phonebloks Modular Electronics](https://phonebloks.com/)
