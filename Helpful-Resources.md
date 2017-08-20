@@ -4,3 +4,7 @@
 - Pine 64
 - Nordic Semiconductor
 - JerryScript
+
+# Design Inspiration
+
+- [One Education Infinity XO modular laptop](https://www.one-education.org/pages/infinity)
