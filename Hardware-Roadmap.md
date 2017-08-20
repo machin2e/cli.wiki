@@ -6,6 +6,8 @@
 - I/O component/layer
 
 ## Future Components
-- camera
+- camera (for use in potentially multi-camera systems)
+- audio I/O (speaker, mic)
+- voice I/O (possible specialization of audio I/O component)
 - screen
 - button attachment
