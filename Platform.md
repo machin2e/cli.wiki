@@ -13,11 +13,19 @@ The Editor provides:
 - graphical 
 
 ## Command Line Interface
+The CLI does:
+- automates selection and assignment of signals (wires) connecting components to each other based on their component descriptions (in associated component files)
+- automates ongoing configuration of programming environment
+- compiles scripts and code from high-level syntax
+- delivers executable environments to hosts (e.g., the compute and control modules)
+- management of systems deployed onto host devices. note there can be multiple "overlapping" systems running on the same set of host devices that are isolated from or communicate with one another. (this is analogous to the container concept for OSs.)
+
 The command line interface provides functions for automating the design, assembly, and programming of systems. Users can enter commands like this:
 
 ```
-eee combine --component mgub/raspberry-pi --component mgub/ir-rangefinder
+machineee combine --component mgub/raspberry-pi --component mgub/ir-rangefinder
 ```
+_This syntax may change to be more like `combo --part mgub/raspberry-pi --part mgub/ir-rangefinder`_.
 
 ## Dashboard
 Provides:
