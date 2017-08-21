@@ -25,7 +25,7 @@ The command line interface provides functions for automating the design, assembl
 ```
 machineee combine --component mgub/raspberry-pi --component mgub/ir-rangefinder
 ```
-_This syntax may change to be more like `combo --part mgub/raspberry-pi --part mgub/ir-rangefinder`_.
+_This syntax may change to be more like `cluster combo --part mgub/raspberry-pi --part mgub/ir-rangefinder`.
 
 ## Dashboard
 Provides:
