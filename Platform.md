@@ -13,7 +13,11 @@ The Editor provides:
 - graphical 
 
 ## Command Line Interface
-TODO
+The command line interface provides functions for automating the design, assembly, and programming of systems. Users can enter commands like this:
+
+```
+eee combine --component mgub/raspberry-pi --component mgub/ir-rangefinder
+```
 
 ## Dashboard
 Provides:
