@@ -10,7 +10,8 @@ Machineee's hardware is designed to provide a standard hardware building block o
 
 ## Editor (Android, iOS)
 The Editor provides:
-- graphical 
+- graphical system configuration framework (generates workspaces identical to those built by the CLI, with common backing APIs)
+- graphical programming framework (based on components, interfaces, tasks; possibly events; possibly using pub-sub model to decouple applications from distributed hardware)
 
 ## Command Line Interface
 The CLI does:
