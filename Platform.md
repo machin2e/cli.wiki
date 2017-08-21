@@ -16,10 +16,10 @@ The Editor provides:
 ## Command Line Interface
 The CLI does:
 - automates selection and assignment of signals (wires) connecting components to each other based on their component descriptions (in associated component files)
-- automates ongoing configuration of programming environment
-- compiles scripts and code from high-level syntax
-- delivers executable environments to hosts (e.g., the compute and control modules)
-- management of systems deployed onto host devices. note there can be multiple "overlapping" systems running on the same set of host devices that are isolated from or communicate with one another. (this is analogous to the container concept for OSs.)
+- automates ongoing configuration of programming environment (`machineee combine`, once per project, but can revise; each time generates new scripting framework and automatically versions with git)
+- compiles scripts and code from high-level syntax (generated automatically from `machineee combine`)
+- delivers executable environments to hosts (e.g., the compute and control modules) (`machineee push`)
+- management of systems deployed onto host devices. note there can be multiple "overlapping" systems running on the same set of host devices that are isolated from or communicate with one another. (this is analogous to the container concept for OSs.) (`machineee network`)
 
 The command line interface provides functions for automating the design, assembly, and programming of systems. Users can enter commands like this:
 
