@@ -3,13 +3,13 @@
 ## Tools
 
 Gesso aims to make working as a community as streamlined as possible. The core set of tools we use includes:
+- [CircuitMaker](https://circuitmaker.com/) is where Gesso's printed circuit board designs are made and stored. We also archive the designs on GitHub so they can be manually reproduced if needed.
+- [GitHub](https://github.com/gesso) is where Gesso's open source software and hardware designs are stored and where work on them is organized collaboratively.
+- [Gitter](https://gitter.im/gesso/gesso) is where we discuss our hardware designs, software development tools, and anything else! We use this together with GitHub issues to organize our work. To learn how we use issues, read the [Workflow][#workflow] section below (make sure to check out the [GitHub Flow](https://guides.github.com/introduction/flow/) article).
 
-- CircuitMaker [Website](https://circuitmaker.com/), [Forum](https://circuitmaker.com/forum), [YouTube Tutorials](https://www.youtube.com/channel/UCbkzlBx4QBw51f-lVDUKewg), [Instructions for Manufacturing on OSHPark](http://docs.oshpark.com/design-tools/altium-circuitmaker/)
-- [Gitter](https://gitter.im/gesso/gesso)
-- [GitHub](https://github.com/gesso) (here!)
-
-- [TinkerCad](https://www.tinkercad.com/) for simple component structure modeling that lends itself to sharing and re-use.
-- [FreeCAD](https://www.freecadweb.org/) if you need heaver-lifting CAD environment.
+Gesso includes physical enclosure designs for its printed circuit boards. These can be ordered by anyone directly from on-demand manufacturing services like [Shapeways](https://www.shapeways.com/). Presently, there's no preference for producing 3D models for Gesso. Some of the software under consideration includes:
+- [TinkerCad](https://www.tinkercad.com/) is a very simple 3D modeling application that can be run entirely in a web browser and encourages sharing models under open source licensing.
+- [FreeCAD](https://www.freecadweb.org/) may be better for more serious 3D modeling.
 
 ## Workflow
 
