@@ -1,7 +1,5 @@
 # How to Contribute
 
-## Tools
-
 Gesso aims to make working as a community as streamlined as possible. The core set of tools we use includes:
 - [CircuitMaker](https://circuitmaker.com/) is where Gesso's printed circuit board designs are made and stored. We also archive the designs on GitHub so they can be manually reproduced if needed.
 - [GitHub](https://github.com/gesso) is where Gesso's open source software and hardware designs are stored and where work on them is organized collaboratively.
