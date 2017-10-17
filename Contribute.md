@@ -17,8 +17,11 @@ To contribute to Gesso, follow the [GitHub Flow](https://guides.github.com/intro
 
 ## Training
 
-### Circuit Design
-TODO
+### Printed Circuit Board Design
+Gesso's printed circuit board designs are available on [CircuitMaker](https://circuitmaker.com/). CircuitMaker is free to use, even for many professional-quality PCBs. To learn how to use CircuitMaker, take a look at the [YouTube Tutorials](https://www.youtube.com/channel/UCbkzlBx4QBw51f-lVDUKewg) and peruse the [forums](https://circuitmaker.com/forum).
+
+### Printed Circuit Board Manufacturing
+To manufacture PCBs designed with CircuitMaker, started by reading [Instructions for Manufacturing on OSHPark](http://docs.oshpark.com/design-tools/altium-circuitmaker/).
 
 ### Software
 TODO
