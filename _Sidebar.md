@@ -3,5 +3,5 @@
 [Projects](Projects)  
 [Philosophy](Philosophy)  
 [Concepts](Concepts)  
-[How to Contribute](Contribute)  
+[How to Contribute](How-to-Contribute)  
 [Useful Resources](Helpful-Resources)  
