@@ -1,3 +1,1 @@
-We've set out to redefine what it means to work with hardware. What does this mean? Well, there are assumptions that we make when we work with hardware. Usually, we aren't aware of these. That's why they're assumptions. We think they are simply the way they are because that's the way they need to be. Let me clarify.
-
-TODO
+Gesso set out to define a new way for communities to develop custom hardware systems to solve problems and explore interests that are typically considered impractical because of the amount of technical work required to produce practical systems in a form that can actually be useful. What does this mean? Well, there are assumptions that we make when we work with hardware. Usually, we aren't aware of these. That's why they're assumptions. We think they are simply the way they are because that's the way they need to be.
