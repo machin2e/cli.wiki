@@ -1,5 +1,6 @@
 [Home](Home)  
 [Platform](Platform)  
+[Community](Community)  
 [Projects](Projects)  
 [Philosophy](Philosophy)  
 [Concepts](Concepts)  
