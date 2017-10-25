@@ -1,5 +1,3 @@
-Welcome to the Gesso wiki.
-
 _"A work of art is a machine with an aesthetic purpose."_ ‒ [James Boyk](http://www.its.caltech.edu/~boyk/), Pianist in Residence at Caltech, in an email to [Gerry Sussman](http://groups.csail.mit.edu/mac/users/gjs/gjs.html)
 
 # What is Gesso?
