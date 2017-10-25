@@ -6,7 +6,7 @@ Gesso tools are designed with the aim to make creating such systems engaging and
 
 In short, Gesso aims to provide tools that allow creators to focus more on the aesthetic qualities of systems as they're creating them. This attitude is reflected in this quote:
 
-_"A work of art is a machine with an aesthetic purpose."_ ‒ [James Boyk](http://www.its.caltech.edu/~boyk/), Pianist in Residence at Caltech, in an email to [Gerry Sussman](http://groups.csail.mit.edu/mac/users/gjs/gjs.html)
+> _"A work of art is a machine with an aesthetic purpose."_ ‒ [James Boyk](http://www.its.caltech.edu/~boyk/), Pianist in Residence at Caltech, in an email to [Gerry Sussman](http://groups.csail.mit.edu/mac/users/gjs/gjs.html)
 
 In more technical terms, Gesso is a modular, flexible, and re-configurable computing platform for interactively designing functional embedded and distributed systems by adapting live-programmable modules with a visual programming interface on smartphone or tablet.
 
