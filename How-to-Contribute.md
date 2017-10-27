@@ -9,6 +9,9 @@ Gesso includes physical enclosure designs for its printed circuit boards. These 
 
 # How to Contribute
 
+## Editing the Wiki
+To add to or edit the Gesso project wikis, refer to the [Writing on GitHub](https://help.github.com/categories/writing-on-github/). We suggest starting with [Basic Writing and Formatting Syntax](https://help.github.com/articles/basic-writing-and-formatting-syntax/) and taking a peek at the [Emoji Cheat Sheet](https://www.webpagefx.com/tools/emoji-cheat-sheet/). You may also read [Mastering Markdown Guide](https://guides.github.com/features/mastering-markdown/). To get a feeling for high quality wikis, take a look at [Projects with Great Wikis](https://github.com/showcases/projects-with-great-wikis).
+
 ## Workflow
 
 To contribute to Gesso, follow the [GitHub Flow](https://guides.github.com/introduction/flow/).
