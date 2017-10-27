@@ -1,4 +1,3 @@
-# How to Contribute
 Gesso is an open source community that collectively creates an open platform. This platform includes [open hardware](https://www.oshwa.org/definition/) as defined by the [Open Source Hardware Association](https://www.oshwa.org/) and [open source software](https://opensource.org/osd) as defined by the [Open Source Initiative](https://opensource.org/).
 
 <p align="center">
@@ -8,7 +7,7 @@ Gesso is an open source community that collectively creates an open platform. Th
 
 Gesso is an open source community. Our approach to open source work is largely based on the [Open Source Guides](https://opensource.guide/) by GitHub. We recommend reading those guides to understand open source communities, especially if you're a new to working in open source communities. A good way to start is by reading [Anatomy of an Open Source Project](https://opensource.guide/how-to-contribute/#anatomy-of-an-open-source-project).
 
-# Contributing
+# How to Contribute
 There are many ways to contribute to Gesso. These are some of the essential ways to contribute directly to the Gesso community. You can make edits to the wiki; helping maintain the [website](https://github.com/gesso/gesso.github.io); contribute ideas and report bugs using as issues using GitHub Issues; update or change the hardware; improve or extend our software libraries; help maintain the operating system distribution; develop, document, and better integrate our distributed manufacturing and fulfillment infrastructure (e.g., 3D printer, integration with printed circuit board manufacturing and industrial design fabrication services), revise documentation for clarity, or suggest interesting research and related projects. We welcome other creative contributions, too.
 
 One of the best ways to discover how you'd like to contribute is to start using Gesso in your own projects. When you do this, try to identify some ways that working with Gesso could be better. (What steps did you take in creating your project that seemed unnecessary? How could you create your project faster?) If you use Gesso in your own projects, you can also create entirely new hardware layers and write new software interface for your layer so others in the community can use it in their projects.
