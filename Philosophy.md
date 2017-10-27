@@ -4,4 +4,4 @@ Gesso is a creative community on a mission to research and develop new ways for 
 There are a number of concepts central to Gesso that are important to understand its motivation and philosophy. These concepts form the core of our outlook on creating interactive systems as a community and the importance of community in sustaining diversity and organic innovation that helps creativity communities thrive.
 
 [Interactive Self-Assembly](IASM)  
-DIY as Product Distribution
+DIY as Method of Product Manufacturing and Distribution
