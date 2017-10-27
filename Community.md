@@ -6,9 +6,7 @@ Gesso is release as an open platform including [open hardware](https://www.oshwa
 <a href="https://opensource.org/osd"><img src="https://raw.githubusercontent.com/gesso/gesso.github.io/master/assets/img/osi-standard-logo-100px.png" alt="Open Source Initiative"></a>
 </p>
 
-Read the Open Source Guide by GitHub.
-
-Read about the [Anatomy of an Open Source Project](https://opensource.guide/how-to-contribute/#anatomy-of-an-open-source-project).
+Gesso is an open source community. Our approach to open source work is largely based on the [Open Source Guides](https://opensource.guide/) by GitHub. We recommend reading those guides to understand open source communities, especially if you're a new to working in open source communities. A good way to start is by reading [Anatomy of an Open Source Project](https://opensource.guide/how-to-contribute/#anatomy-of-an-open-source-project).
 
 To add to or edit the Gesso project wikis, refer to the [Writing on GitHub](https://help.github.com/categories/writing-on-github/). We suggest starting with [Basic Writing and Formatting Syntax](https://help.github.com/articles/basic-writing-and-formatting-syntax/) and taking a peek at the [Emoji Cheat Sheet](https://www.webpagefx.com/tools/emoji-cheat-sheet/). You may also read [Mastering Markdown Guide](https://guides.github.com/features/mastering-markdown/). To get a feeling for high quality wikis, take a look at [Projects with Great Wikis](https://github.com/showcases/projects-with-great-wikis).
 
