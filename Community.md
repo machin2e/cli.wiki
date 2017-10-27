@@ -9,12 +9,17 @@ Gesso is an open source community that collectively creates an open platform. Th
 Gesso is an open source community. Our approach to open source work is largely based on the [Open Source Guides](https://opensource.guide/) by GitHub. We recommend reading those guides to understand open source communities, especially if you're a new to working in open source communities. A good way to start is by reading [Anatomy of an Open Source Project](https://opensource.guide/how-to-contribute/#anatomy-of-an-open-source-project).
 
 # Contributing
+There are many ways to contribute to Gesso. These are some of the essential ways to contribute directly to the Gesso community. You can make edits to the wiki; contribute ideas and report bugs using as issues using GitHub Issues; update or change the hardware; improve or extend our software libraries; help maintain the operating system distribution; develop, document, and better integrate our distributed manufacturing and fulfillment infrastructure (e.g., 3D printer, integration with printed circuit board manufacturing and industrial design fabrication services), revise documentation for clarity, or suggest interesting research and related projects. We welcome other creative contributions, too.
+
+One of the best ways to discover how you'd like to contribute is to start using Gesso in your own projects. When you do this, try to identify some ways that working with Gesso could be better. (What steps did you take in creating your project that seemed unnecessary? How could you create your project faster?) If you use Gesso in your own projects, you can also create entirely new hardware layers and write new software interface for your layer so others in the community can use it in their projects.
+
+## Editing the Wiki
 To add to or edit the Gesso project wikis, refer to the [Writing on GitHub](https://help.github.com/categories/writing-on-github/). We suggest starting with [Basic Writing and Formatting Syntax](https://help.github.com/articles/basic-writing-and-formatting-syntax/) and taking a peek at the [Emoji Cheat Sheet](https://www.webpagefx.com/tools/emoji-cheat-sheet/). You may also read [Mastering Markdown Guide](https://guides.github.com/features/mastering-markdown/). To get a feeling for high quality wikis, take a look at [Projects with Great Wikis](https://github.com/showcases/projects-with-great-wikis).
 
 # Code of Conduct
-- https://opensource.guide/code-of-conduct/
+One way Gesso facilitates constructive community is by adopting and enforcing a code of conduct based on the suggestions in the [https://opensource.guide/code-of-conduct/](Open Source Guides). As the guides point out, the a code of conduct is simply a shared document that establishes expectations for behavior for a community's participants. The purpose of adopting and enforcing our code of conduct is to help create a positive social atmosphere for our community to do collaborative work.
 
-# How was the community designed?
-I followed the guide provided by GitHub. GitHub recommends community standards in their [Open Source Guide](https://opensource.guide/). Additional guidance was taken from the [Clef Handbook](https://github.com/clef/handbook).
+# How was the community organized?
+We followed the guide provided by GitHub. GitHub recommends community standards in their [Open Source Guide](https://opensource.guide/). Additional guidance was taken from the [Clef Handbook](https://github.com/clef/handbook).
 
 There are a few document components that GitHub recommends as community standards. These are a README, Code of Conduct, Contributing, and License documents.
