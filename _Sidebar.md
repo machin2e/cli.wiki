@@ -1,6 +1,5 @@
 [Home](Home)  
 [Philosophy](Philosophy)  
-[Concepts](Concepts)  
 [Platform](Platform)  
 [Community](Community)  
 [How to Contribute](How-to-Contribute)  
