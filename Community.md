@@ -12,10 +12,7 @@ There are many ways to contribute to Gesso. These are some of the essential ways
 
 One of the best ways to discover how you'd like to contribute is to start using Gesso in your own projects. When you do this, try to identify some ways that working with Gesso could be better. (What steps did you take in creating your project that seemed unnecessary? How could you create your project faster?) If you use Gesso in your own projects, you can also create entirely new hardware layers and write new software interface for your layer so others in the community can use it in their projects.
 
-Specific suggestions for contributing in these areas are described in the following sections.
-
-## Editing the Wiki
-To add to or edit the Gesso project wikis, refer to the [Writing on GitHub](https://help.github.com/categories/writing-on-github/). We suggest starting with [Basic Writing and Formatting Syntax](https://help.github.com/articles/basic-writing-and-formatting-syntax/) and taking a peek at the [Emoji Cheat Sheet](https://www.webpagefx.com/tools/emoji-cheat-sheet/). You may also read [Mastering Markdown Guide](https://guides.github.com/features/mastering-markdown/). To get a feeling for high quality wikis, take a look at [Projects with Great Wikis](https://github.com/showcases/projects-with-great-wikis).
+Specific suggestions for contributing in these areas are described on the [[How to Contribute|How-to-Contribute]] page.
 
 # Code of Conduct
 Gesso facilitates a constructive and healthy community with a code of conduct. We have adopted and enforce the [Contributor Covenant](https://www.contributor-covenant.org/). We chose this code of conduct because it's consistent with our principles. Specifically, it is released under the [Creative Commons Attribution 4.0 International Public License)[https://github.com/ContributorCovenant/contributor_covenant/blob/master/LICENSE.md]. Moreover, it's been adopted in over 40,000 other open source projects, including tools we use, such as [curl](https://github.com/curl/curl), [Electron](https://github.com/electron/electron), [Atom](https://github.com/atom/atom), and [Eclipse](https://eclipse.org/).
