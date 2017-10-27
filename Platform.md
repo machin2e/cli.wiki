@@ -1,6 +1,6 @@
 Gesso provides an open platform for creating and distributing interactive systems that run on small, embedded computers that use electronic components to achieve interaction with users and the physical world.
 
-## Hardware
+# Hardware
 Five modular hardware components, or *hardware layers*, together make up the _Gesso base layers_.
 
 1. Battery Layer
@@ -18,12 +18,12 @@ Gesso's hardware is designed to provide a standard hardware building block or "h
 [[Documentation|Hardware]]  
 [[Roadmap|Hardware Roadmap]]  
 
-## Editor
+# Editor
 The Editor is an app for Android and iOS devices that provides:
 - graphical system configuration framework (generates workspaces identical to those built by the CLI, with common backing APIs)
 - graphical programming framework (based on components, interfaces, tasks; possibly events; possibly using pub-sub model to decouple applications from distributed hardware)
 
-## Command Line Interface
+# Command Line Interface
 The CLI does:
 - automates selection and assignment of signals (wires) connecting components to each other based on their component descriptions (in associated component files)
 - automates ongoing configuration of programming environment (`gesso compose`, once per project, but can revise; each time generates new scripting framework and automatically versions with git)
@@ -37,8 +37,19 @@ The command line interface provides functions for automating the design, assembl
 gesso compose --component gesso/raspberry-pi --component gesso/ir-rangefinder
 ```
 
-## Dashboard
+# Dashboard
 Provides:
 - repository of projects using Gesso (index of GitHub repositories)
 - portfolios of work/profiles
 - online editor (web-based)
+
+# Research Projects
+
+## Decentralized Distribution Infastructure
+The purpose of the project is to develop a low-cost infrastructure that provides our community with a decentralized and accessible method for fabricating parts, alternative to the traditional, centralized methods of manufacturing and distribution. This supplements integrations with on-demand fabrication services such as [Shapeways](https://www.shapeways.com/).
+
+### 3D Printer
+The 3D printer is a research project based on open source 3D printer designs.
+
+## Smart GPIO Interface
+The smart GPIO interface is an ongoing project started to explore the feasibility of designing a highly-flexible GPIO interface to enable a collection of GPIO functions (including multi-level power distribution) to be mapped onto any set of available, unmapped pins.
