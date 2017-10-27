@@ -1,4 +1,11 @@
 # How to Contribute
+Gesso is release as an open platform including [open hardware](https://www.oshwa.org/definition/) as defined by the [Open Source Hardware Association](https://www.oshwa.org/) and [open software](https://opensource.org/osd) as defined by the [Open Source Initiative](https://opensource.org/).
+
+<p align="center">
+<a href="https://www.oshwa.org/definition/"><img src="https://raw.githubusercontent.com/gesso/gesso.github.io/master/assets/img/oshw-logo-100px.png" alt="Open Source Hardware"></a>
+<a href="https://opensource.org/osd"><img src="https://raw.githubusercontent.com/gesso/gesso.github.io/master/assets/img/osi-standard-logo-100px.png" alt="Open Source Initiative"></a>
+</p>
+
 Read the Open Source Guide by GitHub.
 
 Read about the [Anatomy of an Open Source Project](https://opensource.guide/how-to-contribute/#anatomy-of-an-open-source-project).
