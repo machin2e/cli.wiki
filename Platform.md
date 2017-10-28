@@ -22,14 +22,12 @@ Gesso's hardware is designed to provide a standard hardware building block or "h
 Gesso's development environment is designed for use on smartphones.
 
 ## App
-The app for Android and iOS devices that provides:
+The [Gesso App](https://github.com/gesso/gesso-app-android) for Android and iOS devices that provides:
 - graphical system configuration framework (generates workspaces identical to those built by the CLI, with common backing APIs)
 - graphical programming framework (based on components, interfaces, tasks; possibly events; possibly using pub-sub model to decouple applications from distributed hardware)
 
-[gesso/gesso-app-android](https://github.com/gesso/gesso-app-android)
-
 ## Command Line Interface
-The CLI does:
+The (`gesso`)[https://github.com/gesso/gesso] command line utility:
 - automates selection and assignment of signals (wires) connecting components to each other based on their component descriptions (in associated component files)
 - automates ongoing configuration of programming environment (`gesso compose`, once per project, but can revise; each time generates new scripting framework and automatically versions with git)
 - compiles scripts and code from high-level syntax (generated automatically from `gesso compose`)
