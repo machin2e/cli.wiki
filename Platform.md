@@ -18,10 +18,12 @@ Gesso's hardware is designed to provide a standard hardware building block or "h
 [[Documentation|Hardware]]  
 [[Roadmap|Hardware Roadmap]]  
 
-# Editor
-The Editor is an app for Android and iOS devices that provides:
+# Development Environment
+Gesso's development environment is designed for use on smartphones. The app for Android and iOS devices that provides:
 - graphical system configuration framework (generates workspaces identical to those built by the CLI, with common backing APIs)
 - graphical programming framework (based on components, interfaces, tasks; possibly events; possibly using pub-sub model to decouple applications from distributed hardware)
+
+[gesso/gesso-app-android](https://github.com/gesso/gesso-app-android)
 
 # Command Line Interface
 The CLI does:
@@ -37,8 +39,8 @@ The command line interface provides functions for automating the design, assembl
 gesso compose --component gesso/raspberry-pi --component gesso/ir-rangefinder
 ```
 
-# Dashboard
-Provides:
+# Workspace
+Workspace (previously Dashboard) provides:
 - repository of projects using Gesso (index of GitHub repositories)
 - portfolios of work/profiles
 - online editor (web-based)
