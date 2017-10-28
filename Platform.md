@@ -19,14 +19,14 @@ Gesso's hardware is designed to provide a standard hardware building block or "h
 [[Roadmap|Hardware Roadmap]]  
 
 # Development Environment
-Gesso's development environment is designed for use on smartphones.
+Gesso's development environment is designed for use on smartphones and desktop.
 
-## App
+## Smartphone
 The [Gesso App](https://github.com/gesso/gesso-app-android) for Android and iOS devices that provides:
 - graphical system configuration framework (generates workspaces identical to those built by the CLI, with common backing APIs)
 - graphical programming framework (based on components, interfaces, tasks; possibly events; possibly using pub-sub model to decouple applications from distributed hardware)
 
-## Command Line Interface
+## Desktop
 The [`gesso`](https://github.com/gesso/gesso) command line utility:
 - automates selection and assignment of signals (wires) connecting components to each other based on their component descriptions (in associated component files)
 - automates ongoing configuration of programming environment (`gesso compose`, once per project, but can revise; each time generates new scripting framework and automatically versions with git)
@@ -40,8 +40,8 @@ The command line interface provides functions for automating the design, assembl
 gesso compose --component gesso/raspberry-pi --component gesso/ir-rangefinder
 ```
 
-# Workspace
-Workspace (previously Dashboard) provides:
+# Dashboard
+Dashboard provides:
 - repository of projects using Gesso (index of GitHub repositories)
 - portfolios of work/profiles
 - online editor (web-based)
