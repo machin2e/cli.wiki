@@ -18,4 +18,6 @@ In short, Gesso aims to provide tools that allow creators to focus more on the a
 
 In more technical terms, Gesso is a modular, flexible, and re-configurable computing platform for interactively designing functional embedded and distributed systems by adapting live-programmable modules with a visual programming interface on smartphone or tablet.
 
+> _"The reason I'm painting this way is that I want to be a machine, and I feel that whatever I do and do machine-like is what I want to do."_ ‒ 'What is Pop Art? Answers from 8 Painters', Part 1, G. R. Swenson, in Art News 62, November 1963
+
 There's a complete breakdown of each of these components on the [[Platform|Platform]] page.
