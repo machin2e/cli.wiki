@@ -1,6 +1,6 @@
 # What is Gesso?
 
-Simply, Gesso refers to a set of tools for creating interactive electronic systems that sense and act in the world. Gesso aims to provide tools that automate technical work of constructing systems and place creators at a vantage point where they can reason about the system they're creating, the behavior of the various components of the system, and the way those component interact with each other and the world. 
+Gesso is a set of tools for _interactively_ creating interactive electronic systems that can sense and act in the world. Gesso aims to provide tools that automate technical work of constructing systems by embedding the creator into the automation process by making it interactive and malleable. This places creators at a vantage point where they can reason about the system they'd like to create, and curate the work ‒ decision making ‒ required to produce the system to mechanical processes that can be guided. This allows creators to make complex interactive system structures, define the behavior of the various components of the system, and the way those component interact with each other and the world.
 
 Gesso tools are designed with the aim to make creating such systems engaging and immersive by making the tools to be highly interactive. That is, our aim with Gesso is to make creating interactive systems' form factor and behavior adjustable in an intuitive manner that can be guided by the observations of changes made in that intuitive manner. One might wonder why this matters. After all, computers are dumb machines.
 
