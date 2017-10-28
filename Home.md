@@ -16,7 +16,7 @@ In short, Gesso aims to provide tools that allow creators to focus more on the a
 
 > _"A work of art is a machine with an aesthetic purpose."_ ‒ [James Boyk](http://www.its.caltech.edu/~boyk/), Pianist in Residence at Caltech, in an email to [Gerry Sussman](http://groups.csail.mit.edu/mac/users/gjs/gjs.html)
 
-In more technical terms, Gesso is a modular, flexible, and re-configurable computing platform for interactively designing functional embedded and distributed systems by adapting live-programmable modules with a visual programming interface on smartphone or tablet.
+In more technical terms, Gesso is a modular, flexible, and re-configurable computing platform for interactively designing functional embedded and distributed systems by adapting live-programmable modules with a visual programming interface on smartphone or tablet. It blurs the boundary between intent and outcome.
 
 > _"The reason I'm painting this way is that I want to be a machine, and I feel that whatever I do and do machine-like is what I want to do."_ ‒ 'What is Pop Art? Answers from 8 Painters', Part 1, G. R. Swenson, in Art News 62, November 1963
 
