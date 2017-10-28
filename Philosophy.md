@@ -5,3 +5,12 @@ There are a number of concepts central to Gesso that are important to understand
 
 [Interactive Self-Assembly](IASM)  
 DIY as Method of Product Manufacturing and Distribution
+
+# Principles
+Gesso is designed based on a number of princples:
+- stretchy: distributable, allows boards to be freely moved around an environment, embedded in it in different ways, and adapted
+- combinable: stackable, allows the boards that provide computational function to be concentrated within space
+- embeddable
+- flexible
+- allow iterative creation of working systems: all systems built are functional systems to the greatest possible extent and provide a continuous feedback to inform decisions until the system is considered done
+- able to replicate
