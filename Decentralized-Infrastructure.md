@@ -5,12 +5,12 @@ Gesso aims to organize a complete distributed infrastructure for manufacturing p
 - Arrow Electronics provides the [Arrow Electronics API](http://developers.arrow.com/api/) and specifically, the [Order API](http://developers.arrow.com/api/index.php/site/page?view=orderApi), which can be used to automate creating a cart of electronic parts from a BOM, and ordering it. Our goal is to use this to streamline the parts ordering and checkout process for projects built with Gesso, reducing it to a single "Buy" button on a project page that allows anyone to buy complete kits for any shared project made with Gesso.
 
 # Printed Circuit Boards
-- [MacroFab](https://macrofab.com/) provides their [MacroFab Manufacturing API](https://factory.macrofab.com/apidoc/v2/) for creating new PCBs, managing materials in them, ordering PCB assemblies, managing products, managing inventory, and managing fulfillment of orders.
+- [MacroFab](https://macrofab.com/) provides their [MacroFab Manufacturing API](https://factory.macrofab.com/apidoc/v2/) for creating new PCBs, managing materials in them, ordering PCB assemblies, managing products, managing inventory, and managing fulfillment of orders. Our goal is to integrate PCB manufacturing on a per-project basis so anyone can order small-quantities of custom PCBs for their projects and potentially make them available to others in the community.
 - [Seeed Propagate](https://www.seeedstudio.com/propagate/)
 - [Seeed Fusion](https://www.seeedstudio.com/fusion.html)
 
 # 3D Printing, Molding, Machining
-- [Shapeways](https://www.shapeways.com/) provides a [Developer API](http://developers.shapeways.com/) for uploading and ordering prints.
+- [Shapeways](https://www.shapeways.com/) provides a [Developer API](http://developers.shapeways.com/) for uploading and ordering prints. Our goal is to integrate with services like Shapeways to make ordering custom parts needed for a project available as part of an integrated ordering process.
 - [Voodoo Manufacturing](https://voodoomfg.com/)
 - [fictiv](https://www.fictiv.com/)
 - [Origin](http://www.origin.io/)
