@@ -48,7 +48,7 @@ Dashboard provides:
 
 # Research Projects
 
-## Decentralized Distribution Infastructure
+## [Decentralized Distribution Infastructure](Decentralized-Infrastructure)
 The purpose of the project is to develop a low-cost infrastructure that provides our community with a decentralized and accessible method for fabricating parts, alternative to the traditional, centralized methods of manufacturing and distribution. This supplements integrations with on-demand fabrication services such as [Shapeways](https://www.shapeways.com/).
 
 ### 3D Printer
