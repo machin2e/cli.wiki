@@ -10,6 +10,7 @@ Gesso aims to organize a complete distributed infrastructure for manufacturing p
 - [Seeed Fusion](https://www.seeedstudio.com/fusion.html)
 
 # 3D Printing, Molding, Machining
+- [Shapeways](https://www.shapeways.com/) provides a [Developer API](http://developers.shapeways.com/) for uploading and ordering prints.
 - [Voodoo Manufacturing](https://voodoomfg.com/)
 - [fictiv](https://www.fictiv.com/)
 - [Origin](http://www.origin.io/)
